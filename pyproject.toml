@@ -1,0 +1,10 @@
+[tool.setuptools]
+name = 'lingua-summarizer'
+version = '1.0'
+packages = ['lingua_summarizer']
+[tool.setuptools.dependencies]
+transformers
+nltk
+[build-system]
+requires = ['setuptools>=58', 'wheel', 'pip>=21.2.4']
+build-backend = 'setuptools.build_meta'
